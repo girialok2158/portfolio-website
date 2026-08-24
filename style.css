@@ -1,1 +1,2 @@
 * { margin: 0; padding: 0; box-sizing: border-box; }
+nav { display: flex; gap: 15px; background: #222; padding: 1rem; } nav a { color: white; text-decoration: none; }
